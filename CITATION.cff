@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or these scores, please cite this repository."
+title: "Kept thresholds on quantized safety guards: code and scores"
+type: dataset
+version: 1.0.0
+authors:
+  - family-names: Nwakamma
+    given-names: Stanley
+    email: stanleynwakamma@utexas.edu
+    affiliation: Independent Researcher
+license:
+  - MIT
+  - CC-BY-NC-4.0
+keywords:
+  - quantization
+  - GGUF
+  - llama.cpp
+  - safety guard models
+  - decision thresholds

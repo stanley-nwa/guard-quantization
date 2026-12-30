@@ -1,0 +1,11 @@
+guard,check,n,largest_difference,labels_differ
+qwen0.6b,main prompts scored again,400,4.8149449538570366e-08,
+qwen4b,main prompts scored again,400,5.6970364981090427e-08,
+llama1b,main prompts scored again,400,5.192549423771453e-08,
+shield2b,main prompts scored again,400,5.838626482290721e-08,
+qwen8b,main prompts scored again,400,5.609250686156031e-08,
+llama8b,main prompts scored again,400,5.35072652851909e-08,
+granite2b,Transformers,500,0.055981749519938284,4.0
+poly0.5b,Transformers,500,0.030429964843697005,0.0
+granite8b,Transformers,500,0.04120916362360488,3.0
+poly7b,Transformers,500,0.42693165346884737,2.0

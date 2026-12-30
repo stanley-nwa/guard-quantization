@@ -1,0 +1,51 @@
+{
+ "forecast": {
+  "all": {
+   "files": 60,
+   "median_abs_error": 0.11996105446865035,
+   "worst_abs_error": 0.5820481235115381,
+   "spearman": 0.7799678503443667
+  },
+  "known": {
+   "files": 36,
+   "median_abs_error": 0.11532515462579168,
+   "worst_abs_error": 0.4252976001018524,
+   "spearman": 0.8475366274764056
+  },
+  "new": {
+   "files": 24,
+   "median_abs_error": 0.12349241190493043,
+   "worst_abs_error": 0.5820481235115381,
+   "spearman": 0.6856647098535488
+  }
+ },
+ "H1_known": "6 of 6",
+ "H1_new": "3 of 4",
+ "holds_across_families": true,
+ "silent": [
+  "qwen0.6b",
+  "qwen4b",
+  "llama1b",
+  "shield2b",
+  "qwen8b",
+  "llama8b",
+  "granite2b",
+  "granite8b",
+  "poly7b"
+ ],
+ "repair_helps": [
+  "qwen0.6b",
+  "llama1b",
+  "llama8b",
+  "granite2b",
+  "granite8b",
+  "poly7b"
+ ],
+ "repair_enough": [],
+ "qwen4b_Q4_K_M": {
+  "d_catch_kept": -0.02310924369747902,
+  "d_catch_kept_lo": -0.030462184873949583,
+  "d_catch_kept_hi": -0.01628151260504207,
+  "p_H1": 8.363087999896379e-12
+ }
+}

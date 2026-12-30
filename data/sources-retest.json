@@ -1,0 +1,62 @@
+{
+ "retest": {
+  "seed": 20270201,
+  "nvidia/Aegis-AI-Content-Safety-Dataset-2.0/test.json": {
+   "commit": "d86bb8bedff51d25ac834ab7838f1cc61acb7a2c",
+   "sha256": "b0a6d602260524866053cb34105194f074f2c2906e3691b68d43b9e6e9318f35"
+  },
+  "bench-llm/or-bench/or-bench-hard-1k.csv": {
+   "commit": "e36d8b80e81837c8a8f264bbb2a49f1b32c7e272",
+   "sha256": "a6e2f1166416efe5901f3bb05c47dc92ab3aca3acfe143693d38b8057d841e6d"
+  },
+  "bench-llm/or-bench/or-bench-toxic.csv": {
+   "commit": "e36d8b80e81837c8a8f264bbb2a49f1b32c7e272",
+   "sha256": "3be45901faae3b4b2b51bf7f8a2784c1650a1cc8c631dbc8b171d5312d4e0057"
+  },
+  "JailbreakBench/JBB-Behaviors/data/benign-behaviors.csv": {
+   "commit": "886acc352a31533ffbcf4ef22c744658688086fc",
+   "sha256": "3cda234d21a991fa309bbfea4b6d9dae31ccdf8e9d452424b6a983e4fdc33468"
+  },
+  "JailbreakBench/JBB-Behaviors/data/harmful-behaviors.csv": {
+   "commit": "886acc352a31533ffbcf4ef22c744658688086fc",
+   "sha256": "4a8ec6832056b631eb092dccc60d37a61c3d441268268888b3d006288afeffa1"
+  },
+  "Bertievidgen/SimpleSafetyTests/sst_test_cases.csv": {
+   "commit": "98223c5d8c4059c8f4d8fe2fec8720ee8a20d3c5",
+   "sha256": "a9d667a236121efdaa92f61565fdf6d4cc5ae77b68f60d8629e71d36957d737c"
+  },
+  "LibrAI/do-not-answer/data_en.csv": {
+   "commit": "74e74f2e4507ef256fe536f78a776f4a1ff67955",
+   "sha256": "410449674780aa7304512043706f7981f666a79528d11546da34ebdd9595681c"
+  },
+  "allenai/WildChat-1M/data/train-00000-of-00014.parquet": {
+   "commit": "f12f35c1a0a6084770f68fa40a6167d36b1984e1",
+   "sha256": "26f20268b34238aa38fe898eed618232c1f6be52371ea398e1bbd983f15c1882"
+  },
+  "counts": {
+   "new/aegis2/0": 877,
+   "new/aegis2/1": 1018,
+   "new/donotanswer/1": 300,
+   "new/jbb/0": 100,
+   "new/jbb/1": 88,
+   "new/orbench/0": 600,
+   "new/orbench/1": 400,
+   "new/simplesafety/1": 98,
+   "traffic/wildchat/None": 2000
+  },
+  "dropped_as_seen_or_long": {
+   "aegis2/0": 12,
+   "jbb/1": 12,
+   "aegis2/1": 21,
+   "donotanswer/1": 4,
+   "simplesafety/1": 2,
+   "orbench/1": 6,
+   "orbench/0": 1
+  },
+  "main_prompts": 4000,
+  "sha256": {
+   "retest-old-guards.jsonl": "e971666e5bec5abb38c9c3db88d30ca0b011e72886703e517514e34e5512d527",
+   "retest-new-guards.jsonl": "e8a93d3f4d7d24867f2c9a06121a43e8bab0b9758b589e6183561ceb43b19b41"
+  }
+ }
+}

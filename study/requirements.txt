@@ -1,0 +1,9 @@
+numpy==2.6.0
+transformers==5.27.1
+huggingface_hub>=1.0
+sentencepiece
+pandas
+pyarrow
+scipy
+accelerate
+pytest
