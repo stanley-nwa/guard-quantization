@@ -5,6 +5,6 @@
   "upload_type": "dataset",
   "access_right": "open",
   "license": "cc-by-nc-4.0",
-  "creators": [{"name": "Nwakamma, Stanley", "affiliation": "Independent Researcher"}],
+  "creators": [{"name": "Nwakamma, Stanley", "affiliation": "Independent Researcher"}, {"name": "Nwakamma, Lucius", "affiliation": "Columbia University"}],
   "keywords": ["quantization", "GGUF", "llama.cpp", "safety guard models", "decision thresholds"]
 }

@@ -1,7 +1,7 @@
 # Kept thresholds on quantized safety guards: code and scores
 
 Code, test plans, tables and per-prompt scores for "Fewer false alarms, more misses: kept thresholds on quantized safety guards"
-by Stanley Nwakamma, Independent Researcher (stanleynwakamma@utexas.edu).
+by Stanley Nwakamma, Independent Researcher (stanleynwakamma@utexas.edu), and Lucius Nwakamma, Columbia University.
 
 ## Rebuild the tables from the scores
 
@@ -44,7 +44,7 @@ We didn't keep the commits of the main run's datasets, so if one of them has cha
 ## Changes
 
 - 1.1.0: adds the results at the default threshold of 0.5, which are Table 4 of the paper (`results/retest/default-threshold-q2k.csv`),
-  and the script that makes them (`analysis/default_threshold.py`). The scores and the other tables are the same as in 1.0.0.
+  and the script that makes them (`analysis/default_threshold.py`). Lucius Nwakamma is added as a creator. The scores and the other tables are the same as in 1.0.0.
 
 ## Licenses
 
