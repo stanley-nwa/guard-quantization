@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code or these scores, please cite this repository."
 title: "Kept thresholds on quantized safety guards: code and scores"
 type: dataset
-version: 1.0.0
+version: 1.1.0
 authors:
   - family-names: Nwakamma
     given-names: Stanley

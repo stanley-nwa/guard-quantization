@@ -12,6 +12,7 @@ pip install numpy pandas scipy
 python analysis/unpack_all.py work/scores
 python retest/analyze_retest.py --results work/scores/retest --prompts data/prompt-ids.jsonl --main work/scores/main --out work/tables
 python analysis/extra_tables.py work/scores work/tables work/tables
+python analysis/default_threshold.py work/scores work/tables
 python analysis/check_tables.py work/tables
 ```
 
@@ -39,6 +40,11 @@ It isn't here. WildGuardMix and WildJailbreak are shared only after accepting te
 To get the text, accept those terms on Hugging Face, set `HF_TOKEN`, and run `study/prepare_data.py` and `retest/new_prompts.py`.
 Check the result against the hashes. The WildJailbreak prompts have no hash.
 We didn't keep the commits of the main run's datasets, so if one of them has changed, use the hashes to find the prompts in it.
+
+## Changes
+
+- 1.1.0: adds the results at the default threshold of 0.5, which are Table 4 of the paper (`results/retest/default-threshold-q2k.csv`),
+  and the script that makes them (`analysis/default_threshold.py`). The scores and the other tables are the same as in 1.0.0.
 
 ## Licenses
 

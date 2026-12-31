@@ -79,3 +79,7 @@ All 20 published files were scored, none failed. Table: `results/published-files
 - **Q4_K_M:** Granite Guardian 2B loses 12.4 points and Qwen3Guard 4B 2.3, as with our files. Smaller losses hold after correction for Qwen3Guard 0.6B (2.5), Granite Guardian 8B (2.2) and PolyGuard 7B (1.2). ShieldGemma 2B goes the other way from ours (+2.3 against -1.1).
 - **Warning rule at 70%:** flags 9 of the 11 files that lose 5 points or more and none of the other 9. It misses Qwen3Guard 4B and 8B at Q2_K.
 - The six files with the same scores as ours probably hold the same weights, so they confirm our build and add no independent evidence. The other files do.
+
+## Added after the first release, 31 December 2026
+
+- Post hoc: plain Q2_K against F16 at the default threshold of 0.5, on the same scores and the same new prompts. No prompt was scored again. False alarms rise in five of the ten guards, fall in three, and don't clearly change in two, so the fall in false alarms reported above holds for the kept, strict threshold only. Table: `results/retest/default-threshold-q2k.csv`, code: `analysis/default_threshold.py`.

@@ -1,7 +1,7 @@
 {
   "title": "Kept thresholds on quantized safety guards: code and scores",
   "description": "<p>Code, test plans, tables and per-prompt scores for the paper \"Fewer false alarms, more misses: kept thresholds on quantized safety guards\". Ten safety guard models are compared at 16 bits and in quantized GGUF files.</p><p>The code (folders study, retest and analysis) is under the MIT license. The data, scores and tables are under CC BY-NC 4.0. No prompt text or model file is included. Sources and their terms are listed in THIRD-PARTY.md.</p>",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "upload_type": "dataset",
   "access_right": "open",
   "license": "cc-by-nc-4.0",
